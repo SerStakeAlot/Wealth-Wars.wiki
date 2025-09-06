@@ -167,3 +167,4 @@ Complete economic model and distribution strategy for the $WEALTH token ecosyste
 ---
 
 **Want to learn more?** Check out the [Development Roadmap](Development-Roadmap) for implementation timeline and [Game Overview](Game-Overview) for gameplay mechanics.
+
